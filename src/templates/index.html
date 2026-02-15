@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Un-Search Engine</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <div class="container">
+        <div class="logo">
+            <span class="l-blue">U</span>
+            <span class="l-red">n</span>
+            <span class="l-yellow">-</span>
+            <span class="l-blue">S</span>
+            <span class="l-green">e</span>
+            <span class="l-red">a</span>
+            <span class="l-blue">r</span>
+            <span class="l-yellow">c</span>
+            <span class="l-red">h</span>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="query" placeholder="What do you want to ignore today?">
+        </div>
+
+        <div class="buttons">
+            <button onclick="performUnSearch()">Un-Search</button>
+            <button onclick="feelingUnlucky()">I'm Feeling Unlucky</button>
+        </div>
+
+        <div id="loading" class="hidden">
+            <p id="loading-text">Disconnecting from reality...</p>
+            <div class="spinner"></div>
+        </div>
+
+        <div id="result" class="hidden">
+            <div class="result-card">
+                <p id="did-you-mean" class="did-you-mean hidden"></p>
+                <h3>Result Found (Irrelevant)</h3>
+                <p id="result-text"></p>
+                <a href="#" class="fake-link">Cached</a> - <a href="#" class="fake-link">Similar pages (none)</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 1998-202X The Un-Search Engine. No rights reserved.</p>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+
+</html>
